@@ -1,4 +1,4 @@
-## Elaine Liu Profile
+## Elaine Liu
 
 hi! I'm a developer interested in machine learning, data engineering, and AI research. My background is largely in ML development and evaluation for time-series data.
 
